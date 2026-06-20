@@ -1,0 +1,3130 @@
+[
+  {
+    "name": "Switch Eat Bistro",
+    "id": 3666
+  },
+  {
+    "name": " ",
+    "id": 3769
+  },
+  {
+    "name": "J'ai Bistrot",
+    "id": 3788
+  },
+  {
+    "name": "Simbio",
+    "id": 3881
+  },
+  {
+    "name": "Chef Box",
+    "id": 4188
+  },
+  {
+    "name": "Coffee Shop & Burger",
+    "id": 4239
+  },
+  {
+    "name": "Pasta Del Popolo",
+    "id": 4264
+  },
+  {
+    "name": "Taj Indian",
+    "id": 4289
+  },
+  {
+    "name": "Pizzeria Geniale",
+    "id": 4293
+  },
+  {
+    "name": "Furgoneta Street Chefs - Buzesti",
+    "id": 4528
+  },
+  {
+    "name": "Arepas Colombianas",
+    "id": 4573
+  },
+  {
+    "name": "King Rolls",
+    "id": 4591
+  },
+  {
+    "name": "Patiseria Casandra",
+    "id": 4614
+  },
+  {
+    "name": "Pizza Ciao Napoli",
+    "id": 4624
+  },
+  {
+    "name": "Maher",
+    "id": 4626
+  },
+  {
+    "name": "Burger Van Bistro",
+    "id": 4782
+  },
+  {
+    "name": "Circus Pub",
+    "id": 4814
+  },
+  {
+    "name": "IndiVan",
+    "id": 4818
+  },
+  {
+    "name": "RIBS Bar & Grill",
+    "id": 4822
+  },
+  {
+    "name": "Souk Urban Lebanese",
+    "id": 4827
+  },
+  {
+    "name": "Ai Sushi Bar",
+    "id": 4872
+  },
+  {
+    "name": "Vyro Raw & Vegan Bistro",
+    "id": 4873
+  },
+  {
+    "name": "Fior Di Latte",
+    "id": 4876
+  },
+  {
+    "name": "Bibo Restaurant Dorobanti",
+    "id": 4883
+  },
+  {
+    "name": "Crapelnita Magheru",
+    "id": 4897
+  },
+  {
+    "name": "Sushi Terra Dorobanti",
+    "id": 4942
+  },
+  {
+    "name": "Friddi",
+    "id": 4946
+  },
+  {
+    "name": "Pain au Cafe",
+    "id": 4985
+  },
+  {
+    "name": "Gattini Pasta",
+    "id": 4997
+  },
+  {
+    "name": "Ciorbe si Placinte Mosilor",
+    "id": 5161
+  },
+  {
+    "name": "Cabana Restaurant",
+    "id": 5197
+  },
+  {
+    "name": "Paine si Vin",
+    "id": 5227
+  },
+  {
+    "name": "Yoshi",
+    "id": 5240
+  },
+  {
+    "name": "Naser 3 - Iancului",
+    "id": 5251
+  },
+  {
+    "name": "Gargantua Parc",
+    "id": 5335
+  },
+  {
+    "name": "Hashtag Pub",
+    "id": 5366
+  },
+  {
+    "name": "Pizzicato Icoanei",
+    "id": 5433
+  },
+  {
+    "name": "Coco Urban Kitchen",
+    "id": 5478
+  },
+  {
+    "name": "Toan's Ghica",
+    "id": 5539
+  },
+  {
+    "name": "Caru' cu Bere",
+    "id": 5621
+  },
+  {
+    "name": "Japanos Ateneu",
+    "id": 5665
+  },
+  {
+    "name": "Statia Litoral de la Shoteria",
+    "id": 5698
+  },
+  {
+    "name": "Hanul lui Manuc",
+    "id": 5803
+  },
+  {
+    "name": "Taverna Sârbului",
+    "id": 5913
+  },
+  {
+    "name": "Porto Gallo Piata Victoriei",
+    "id": 6027
+  },
+  {
+    "name": "El Pato",
+    "id": 6054
+  },
+  {
+    "name": "Roll Master Halelor",
+    "id": 6203
+  },
+  {
+    "name": "Pizzeria Athos",
+    "id": 6295
+  },
+  {
+    "name": "Yoyo Burgers",
+    "id": 6329
+  },
+  {
+    "name": "Teto",
+    "id": 6407
+  },
+  {
+    "name": "Crama Hanul Hangitei",
+    "id": 6477
+  },
+  {
+    "name": "Grano",
+    "id": 6514
+  },
+  {
+    "name": "Fabio Pizza Traian",
+    "id": 6536
+  },
+  {
+    "name": "ORYGYNS Specialty Coffee Romana",
+    "id": 6545
+  },
+  {
+    "name": "Salad Revolution",
+    "id": 6658
+  },
+  {
+    "name": "Treevi Pizza Al Taglio Universitate",
+    "id": 6694
+  },
+  {
+    "name": "Red Angus Restaurant",
+    "id": 6861
+  },
+  {
+    "name": "Chinese Garden Bucuresti",
+    "id": 6864
+  },
+  {
+    "name": "Coolinart",
+    "id": 6876
+  },
+  {
+    "name": "Yasser",
+    "id": 6890
+  },
+  {
+    "name": "Wok pe loc",
+    "id": 6958
+  },
+  {
+    "name": "Pizza Dorobanti",
+    "id": 7036
+  },
+  {
+    "name": "Tacos Factory",
+    "id": 7071
+  },
+  {
+    "name": "Coftale Coffee Shop",
+    "id": 7088
+  },
+  {
+    "name": "Rawdia",
+    "id": 7095
+  },
+  {
+    "name": "Chopstix Unirii Parter",
+    "id": 7232
+  },
+  {
+    "name": "Cesme",
+    "id": 7239
+  },
+  {
+    "name": "Crosto Pizza",
+    "id": 7431
+  },
+  {
+    "name": "Nori Sushi",
+    "id": 7577
+  },
+  {
+    "name": "BCheese Pasta",
+    "id": 7651
+  },
+  {
+    "name": "Serendipity Bistro",
+    "id": 7652
+  },
+  {
+    "name": "Chiftelarie Dorobanți",
+    "id": 7683
+  },
+  {
+    "name": "The Temple - Social Pub",
+    "id": 7687
+  },
+  {
+    "name": "Scovergaria Micai",
+    "id": 7688
+  },
+  {
+    "name": "Urban Dada",
+    "id": 7937
+  },
+  {
+    "name": "La Gil",
+    "id": 7945
+  },
+  {
+    "name": "5ENSI by BeanZ Cafe",
+    "id": 7960
+  },
+  {
+    "name": "YOLK the egg station",
+    "id": 7962
+  },
+  {
+    "name": "Dristor Kebap Delivery - Franceza",
+    "id": 8173
+  },
+  {
+    "name": "Burgr Factory Romana",
+    "id": 8306
+  },
+  {
+    "name": "Soare Lanka",
+    "id": 8720
+  },
+  {
+    "name": "Lente Arcului",
+    "id": 8735
+  },
+  {
+    "name": "Artemis Restaurant",
+    "id": 8780
+  },
+  {
+    "name": "Cocoșu Roșu",
+    "id": 8888
+  },
+  {
+    "name": "Sarmale&Sarmale",
+    "id": 8996
+  },
+  {
+    "name": "Burger King Piata Sudului",
+    "id": 9006
+  },
+  {
+    "name": "MODELiER",
+    "id": 9129
+  },
+  {
+    "name": "Kabo",
+    "id": 9375
+  },
+  {
+    "name": "Osteria Zucca",
+    "id": 9445
+  },
+  {
+    "name": "D20 Urban bistro",
+    "id": 9492
+  },
+  {
+    "name": "Brutal Pancakes",
+    "id": 9510
+  },
+  {
+    "name": "Bread&Spices",
+    "id": 9511
+  },
+  {
+    "name": "Salad Box Park Lake",
+    "id": 9524
+  },
+  {
+    "name": "Taksim AFI",
+    "id": 9528
+  },
+  {
+    "name": "Turkish Kitchen",
+    "id": 9532
+  },
+  {
+    "name": "Resto Aperto",
+    "id": 9538
+  },
+  {
+    "name": "Buongiorno Italian Victoriei",
+    "id": 9709
+  },
+  {
+    "name": "Duman Oriental Cuisine",
+    "id": 9830
+  },
+  {
+    "name": "Gyros Thessalonikis Centru Vechi",
+    "id": 9832
+  },
+  {
+    "name": "Taverna Racilor Herastrau",
+    "id": 10016
+  },
+  {
+    "name": "Shift",
+    "id": 10136
+  },
+  {
+    "name": "Beca's Kitchen",
+    "id": 10141
+  },
+  {
+    "name": "Subway Centrul Vechi",
+    "id": 10146
+  },
+  {
+    "name": "Beauty Food",
+    "id": 10187
+  },
+  {
+    "name": "LA MICUTU",
+    "id": 10259
+  },
+  {
+    "name": "Suzana Ribs & Wings",
+    "id": 10548
+  },
+  {
+    "name": "Latin Pizza Centrul Vechi",
+    "id": 10625
+  },
+  {
+    "name": "Level Up",
+    "id": 10909
+  },
+  {
+    "name": "Pizzeria Volare",
+    "id": 11959
+  },
+  {
+    "name": "Restaurant Barrio",
+    "id": 11967
+  },
+  {
+    "name": "Dream by MGC",
+    "id": 12597
+  },
+  {
+    "name": "Derya Doner Kebab",
+    "id": 12604
+  },
+  {
+    "name": "Sublimmme",
+    "id": 12807
+  },
+  {
+    "name": "MAT Restaurant",
+    "id": 12819
+  },
+  {
+    "name": "Al Wady",
+    "id": 13022
+  },
+  {
+    "name": "Shaorma La Băiatu Mendeleev",
+    "id": 13485
+  },
+  {
+    "name": "Plantini One",
+    "id": 13575
+  },
+  {
+    "name": "Dristor Doner Tineretului",
+    "id": 13599
+  },
+  {
+    "name": "Dristor Grill Steakhouse",
+    "id": 13610
+  },
+  {
+    "name": "Il Cantuccio",
+    "id": 13687
+  },
+  {
+    "name": "King Rolls AFI",
+    "id": 13994
+  },
+  {
+    "name": "Pui la Jar Popesti",
+    "id": 14665
+  },
+  {
+    "name": "Artizan Beer",
+    "id": 14715
+  },
+  {
+    "name": "Sushi Yoko Yoko Bălcescu",
+    "id": 14758
+  },
+  {
+    "name": "Calderon 18",
+    "id": 14843
+  },
+  {
+    "name": "Trattoria Verdi Unirii",
+    "id": 14948
+  },
+  {
+    "name": "La Falafel",
+    "id": 15358
+  },
+  {
+    "name": "Restaurant PengYou Hala Traian",
+    "id": 15470
+  },
+  {
+    "name": "Love You Choux by Livrez Fericire Victoriei",
+    "id": 15475
+  },
+  {
+    "name": "Gyros Sotos",
+    "id": 15829
+  },
+  {
+    "name": "Antica Pizza",
+    "id": 16102
+  },
+  {
+    "name": "Arabesk",
+    "id": 16287
+  },
+  {
+    "name": "Pizza Bonita Titan",
+    "id": 16358
+  },
+  {
+    "name": "Cetatea din Alep",
+    "id": 16498
+  },
+  {
+    "name": "La Placinte Stefan cel Mare",
+    "id": 17106
+  },
+  {
+    "name": "The Globe Restaurant",
+    "id": 17277
+  },
+  {
+    "name": "Carcalete de la Yolk Universitate",
+    "id": 17294
+  },
+  {
+    "name": "Kilkenny-Pizza & Burgers",
+    "id": 17663
+  },
+  {
+    "name": "Tulin Lebanese Restaurant",
+    "id": 17672
+  },
+  {
+    "name": "Gratar Obor Garden",
+    "id": 18069
+  },
+  {
+    "name": "PIZZAMANIA 2GO CALEA VICTORIEI",
+    "id": 18325
+  },
+  {
+    "name": "TRICKSHOT Mega Mall",
+    "id": 18836
+  },
+  {
+    "name": "Zest Pizza Coltea",
+    "id": 18845
+  },
+  {
+    "name": "Twenty Eight Cafe",
+    "id": 18852
+  },
+  {
+    "name": "Amoom",
+    "id": 18865
+  },
+  {
+    "name": "Lee Ho Orhideea Carrefour",
+    "id": 18900
+  },
+  {
+    "name": "Circus Doner",
+    "id": 19241
+  },
+  {
+    "name": "Lente Dionisie Lupu",
+    "id": 19315
+  },
+  {
+    "name": "Efes",
+    "id": 19422
+  },
+  {
+    "name": "Foodbazaar",
+    "id": 19623
+  },
+  {
+    "name": "Bella Napoli",
+    "id": 20058
+  },
+  {
+    "name": "HYGGE - Social Kitchen",
+    "id": 20428
+  },
+  {
+    "name": "Burger King Piața Victoriei",
+    "id": 20499
+  },
+  {
+    "name": "La Colt Kebab",
+    "id": 20601
+  },
+  {
+    "name": "Mon Cher Decebal",
+    "id": 20770
+  },
+  {
+    "name": "Kung Fu King Mihalache",
+    "id": 20788
+  },
+  {
+    "name": "Gyros Athena",
+    "id": 20794
+  },
+  {
+    "name": "Energiea",
+    "id": 22227
+  },
+  {
+    "name": "Dristor Kebap Tantuni",
+    "id": 22300
+  },
+  {
+    "name": "Dristor Kebap Camil Ressu",
+    "id": 22301
+  },
+  {
+    "name": "Zaatar Hub – Shaorma, Grill & Meze",
+    "id": 22354
+  },
+  {
+    "name": "Fabrica de Pizza",
+    "id": 22451
+  },
+  {
+    "name": "Mosilor Doner",
+    "id": 22987
+  },
+  {
+    "name": "Goodeats delivered by Hotel Capital Plaza",
+    "id": 23126
+  },
+  {
+    "name": "Sweetology Cismigiu",
+    "id": 23918
+  },
+  {
+    "name": "Savoury Coffee Shop",
+    "id": 24340
+  },
+  {
+    "name": "Crapelnita Gastrobar",
+    "id": 24397
+  },
+  {
+    "name": "Dum-Dum Kebab",
+    "id": 24729
+  },
+  {
+    "name": "Restaurantul La Matei",
+    "id": 24775
+  },
+  {
+    "name": "Presto Pizza Traian",
+    "id": 24834
+  },
+  {
+    "name": "Donerboom Barbu Vacarescu",
+    "id": 24993
+  },
+  {
+    "name": "Manay Chinese Food Brancoveanu",
+    "id": 25004
+  },
+  {
+    "name": "Rio Juice Ateneu",
+    "id": 25287
+  },
+  {
+    "name": "Zest Pizza Militari",
+    "id": 25300
+  },
+  {
+    "name": "Capricciosa",
+    "id": 25542
+  },
+  {
+    "name": "Cofetaria Maria",
+    "id": 26556
+  },
+  {
+    "name": "Cofetaria Constance Dr. Felix",
+    "id": 26560
+  },
+  {
+    "name": "Meron Cișmigiu",
+    "id": 26745
+  },
+  {
+    "name": "Bolt Market Central",
+    "id": 27141
+  },
+  {
+    "name": "Puii Mei",
+    "id": 28599
+  },
+  {
+    "name": "Emre Baklava Magheru",
+    "id": 28610
+  },
+  {
+    "name": "dogu.",
+    "id": 28629
+  },
+  {
+    "name": "ViceCream",
+    "id": 29016
+  },
+  {
+    "name": "In House Pastrami & More Rosetti",
+    "id": 29820
+  },
+  {
+    "name": "Cartofisserie Bratianu",
+    "id": 30291
+  },
+  {
+    "name": "Nicolai",
+    "id": 30696
+  },
+  {
+    "name": "Wing Eat – The Park",
+    "id": 30781
+  },
+  {
+    "name": "Conacul Nobil Pache",
+    "id": 31247
+  },
+  {
+    "name": "Aroma by Chef Paul",
+    "id": 32446
+  },
+  {
+    "name": "Burgerescu Vitan",
+    "id": 32712
+  },
+  {
+    "name": "Gratar Obor",
+    "id": 32858
+  },
+  {
+    "name": "Burgeria Stirbei",
+    "id": 32872
+  },
+  {
+    "name": "Davidone Pizza",
+    "id": 32875
+  },
+  {
+    "name": "Shaormeria C&A Izvor",
+    "id": 32876
+  },
+  {
+    "name": "14 TH Lane 2",
+    "id": 33002
+  },
+  {
+    "name": "Boutique du pain 1",
+    "id": 33008
+  },
+  {
+    "name": "Bustin’ Bowls Vitan",
+    "id": 33154
+  },
+  {
+    "name": "CRAVE by Cookies&Friends",
+    "id": 33345
+  },
+  {
+    "name": "Kantine",
+    "id": 33720
+  },
+  {
+    "name": "Trattoria Il Calcio Universitate",
+    "id": 34337
+  },
+  {
+    "name": "Restaurant Matheos",
+    "id": 34587
+  },
+  {
+    "name": "10 Meniuri Românești",
+    "id": 34738
+  },
+  {
+    "name": "VIA Shoteria",
+    "id": 35030
+  },
+  {
+    "name": "Poki-Woki Halelor",
+    "id": 35228
+  },
+  {
+    "name": "HARE by Shift",
+    "id": 35606
+  },
+  {
+    "name": "Las Clatite Dorobanti",
+    "id": 35636
+  },
+  {
+    "name": "Casa de Tacos",
+    "id": 35754
+  },
+  {
+    "name": "EggsMania",
+    "id": 36342
+  },
+  {
+    "name": "Ok Sushi",
+    "id": 36468
+  },
+  {
+    "name": "La Italianu Veteranilor",
+    "id": 37027
+  },
+  {
+    "name": "Jarre par Alouette",
+    "id": 37309
+  },
+  {
+    "name": "Dristor Kebap Pantelimon",
+    "id": 37712
+  },
+  {
+    "name": "Taco Bell Mega Mall",
+    "id": 38412
+  },
+  {
+    "name": "Clătite Uriașe Bușteni 2012",
+    "id": 38762
+  },
+  {
+    "name": "Veloce Pizza",
+    "id": 39356
+  },
+  {
+    "name": "Di'Vino Pizza & Paste",
+    "id": 40440
+  },
+  {
+    "name": "Restaurant Provence Iancului",
+    "id": 40970
+  },
+  {
+    "name": "Pizza High Heels",
+    "id": 41383
+  },
+  {
+    "name": "Lingurițe Dulci",
+    "id": 41386
+  },
+  {
+    "name": "Trattoria Colosseum",
+    "id": 41771
+  },
+  {
+    "name": "Trattoria Belvedere",
+    "id": 41808
+  },
+  {
+    "name": "Pizzeria Maestro",
+    "id": 41811
+  },
+  {
+    "name": "Burgeria Cotroceni",
+    "id": 42618
+  },
+  {
+    "name": "PIZZAMANIA VICTORIEI",
+    "id": 42631
+  },
+  {
+    "name": "Fornetti Romana",
+    "id": 43015
+  },
+  {
+    "name": "Shaormeria Băneasa Coșbuc",
+    "id": 43429
+  },
+  {
+    "name": "Fu Lin Men",
+    "id": 43483
+  },
+  {
+    "name": "South Burger",
+    "id": 44019
+  },
+  {
+    "name": "Pizza Natura",
+    "id": 44753
+  },
+  {
+    "name": "Poke House",
+    "id": 45505
+  },
+  {
+    "name": "Bistro Lanka",
+    "id": 45551
+  },
+  {
+    "name": "Ibrick",
+    "id": 45692
+  },
+  {
+    "name": "Smashed Burgers",
+    "id": 46246
+  },
+  {
+    "name": "The Kimchi",
+    "id": 46548
+  },
+  {
+    "name": "Ffp Delivery(Fast Food Plevnei)",
+    "id": 46550
+  },
+  {
+    "name": "Li Wu Stefan cel Mare",
+    "id": 46653
+  },
+  {
+    "name": "Calif Militari",
+    "id": 46792
+  },
+  {
+    "name": "MEGA Doner",
+    "id": 46948
+  },
+  {
+    "name": "Restaurant Alibaba",
+    "id": 47107
+  },
+  {
+    "name": "TRATTORIA L'OROSCOPO",
+    "id": 47203
+  },
+  {
+    "name": "Brutaria Colt de paine",
+    "id": 48135
+  },
+  {
+    "name": "Trattoria Adagio",
+    "id": 48470
+  },
+  {
+    "name": "Poli Chinese Street Food Universitate",
+    "id": 49782
+  },
+  {
+    "name": "Batroun Lebanese Cuisine",
+    "id": 49795
+  },
+  {
+    "name": "Inpresso Lounge",
+    "id": 50292
+  },
+  {
+    "name": "Sumeshi Sushi Austrului",
+    "id": 50676
+  },
+  {
+    "name": "Ted's Romana",
+    "id": 51135
+  },
+  {
+    "name": "Burrito revolucion",
+    "id": 51496
+  },
+  {
+    "name": "Slow Restaurant",
+    "id": 51733
+  },
+  {
+    "name": "Yoshi Izakaya",
+    "id": 52508
+  },
+  {
+    "name": "BUN SI TOT",
+    "id": 52509
+  },
+  {
+    "name": "Shaorma WOW",
+    "id": 52883
+  },
+  {
+    "name": "Gyros Dionysos Apaca",
+    "id": 53198
+  },
+  {
+    "name": "Oala Babei",
+    "id": 53205
+  },
+  {
+    "name": "Hot Meals Wok",
+    "id": 53208
+  },
+  {
+    "name": "Time for Pizza",
+    "id": 53495
+  },
+  {
+    "name": "SNAQ",
+    "id": 53927
+  },
+  {
+    "name": "Oyster Bar by Taverna Racilor",
+    "id": 54362
+  },
+  {
+    "name": "Oala cu mâncare",
+    "id": 54887
+  },
+  {
+    "name": "Buoni e Bravi - Piata Rosetti",
+    "id": 54968
+  },
+  {
+    "name": "Buon Panino Traian",
+    "id": 55213
+  },
+  {
+    "name": "Famous Burger Traian",
+    "id": 55219
+  },
+  {
+    "name": "La Shaorma Traian",
+    "id": 55229
+  },
+  {
+    "name": "Noodlemania Traian",
+    "id": 55293
+  },
+  {
+    "name": "Shaormeria Băneasa Domino",
+    "id": 55471
+  },
+  {
+    "name": "Rolls Up",
+    "id": 55628
+  },
+  {
+    "name": "Old Shanghai Restaurant",
+    "id": 56001
+  },
+  {
+    "name": "Pep & Pepper Orhideea",
+    "id": 56521
+  },
+  {
+    "name": "Kanpai Decebal",
+    "id": 56841
+  },
+  {
+    "name": "Pita factory",
+    "id": 56893
+  },
+  {
+    "name": "ADITI's Kitchen",
+    "id": 56894
+  },
+  {
+    "name": "Basegrill Apaca",
+    "id": 56935
+  },
+  {
+    "name": "Zeina Kebap Iuliu Maniu",
+    "id": 57587
+  },
+  {
+    "name": "Zeina Kebap Popa Nicolae",
+    "id": 57592
+  },
+  {
+    "name": "Neighbours Kitchen & Coffee",
+    "id": 57594
+  },
+  {
+    "name": "Restaurant MONADA",
+    "id": 58943
+  },
+  {
+    "name": "ZAIN Halal Restaurant Libanez",
+    "id": 59078
+  },
+  {
+    "name": "Mano+Bocca Panini Bar",
+    "id": 59081
+  },
+  {
+    "name": "Obraznic",
+    "id": 59675
+  },
+  {
+    "name": "Namaste India",
+    "id": 60252
+  },
+  {
+    "name": "PhoBar Home",
+    "id": 60612
+  },
+  {
+    "name": "LBFC (Le Bab Fried Chicken) - Mosilor",
+    "id": 60760
+  },
+  {
+    "name": "Spartan Mall Vitan",
+    "id": 60908
+  },
+  {
+    "name": "Napoletta Traian",
+    "id": 61203
+  },
+  {
+    "name": "A37 Pizza",
+    "id": 61219
+  },
+  {
+    "name": "Manky fast food",
+    "id": 61544
+  },
+  {
+    "name": "Mumbai Food Cotroceni",
+    "id": 61963
+  },
+  {
+    "name": "Gioia Herastrau",
+    "id": 61980
+  },
+  {
+    "name": "Berliner Donuts Calea Victoriei",
+    "id": 62241
+  },
+  {
+    "name": "Vibes Cafe",
+    "id": 62807
+  },
+  {
+    "name": "Mira Pizza & Paste",
+    "id": 63085
+  },
+  {
+    "name": "Go Veggie - vegan & healthy eating",
+    "id": 63100
+  },
+  {
+    "name": "Restaurant Home",
+    "id": 63102
+  },
+  {
+    "name": "Gelateria La Romana dal 1947 Victoriei",
+    "id": 63252
+  },
+  {
+    "name": "Maison des Crepes Romana",
+    "id": 63256
+  },
+  {
+    "name": "Mon Cher Cafe Dorobanti",
+    "id": 63261
+  },
+  {
+    "name": "Forever Pizza",
+    "id": 63455
+  },
+  {
+    "name": "ClatEATarie Centrul vechi",
+    "id": 63923
+  },
+  {
+    "name": "Park View Caffe Bistro",
+    "id": 63926
+  },
+  {
+    "name": "Hama Grill Food",
+    "id": 63992
+  },
+  {
+    "name": "Frudisiac",
+    "id": 64070
+  },
+  {
+    "name": "Copt de Fericire",
+    "id": 64419
+  },
+  {
+    "name": "Popeyes Lemon Park Retail",
+    "id": 64473
+  },
+  {
+    "name": "18CTEA Victoriei",
+    "id": 65484
+  },
+  {
+    "name": "Sara Bistro Cotroceni",
+    "id": 65577
+  },
+  {
+    "name": "Pho Thin",
+    "id": 65656
+  },
+  {
+    "name": "Patiseria Tineretului Stefan cel Mare",
+    "id": 65881
+  },
+  {
+    "name": "Isha Restaurant Indian",
+    "id": 66063
+  },
+  {
+    "name": "Yusuf Kebap",
+    "id": 66949
+  },
+  {
+    "name": "Apollo 111 pizza",
+    "id": 67306
+  },
+  {
+    "name": "Nordsee Bucuresti Mall",
+    "id": 67396
+  },
+  {
+    "name": "Bucataria Romaneasca",
+    "id": 67613
+  },
+  {
+    "name": "Baba Takeaway",
+    "id": 67766
+  },
+  {
+    "name": "Mr. Crispy Crangasi",
+    "id": 67886
+  },
+  {
+    "name": "TRESS2 LOUNGE & CAFFE",
+    "id": 68171
+  },
+  {
+    "name": "Mon Paris Restaurant & Lounge",
+    "id": 68464
+  },
+  {
+    "name": "Timeout Pizza",
+    "id": 68506
+  },
+  {
+    "name": "Trattoria del Conte",
+    "id": 68507
+  },
+  {
+    "name": "Time 4 Food",
+    "id": 68508
+  },
+  {
+    "name": "Imperial Turkish Cuisine&Steakhouse",
+    "id": 69916
+  },
+  {
+    "name": "Salad Spot",
+    "id": 70120
+  },
+  {
+    "name": "City Grill Delivery Foisorul de Foc",
+    "id": 70222
+  },
+  {
+    "name": "Nom Nom Bistro Bucuresti",
+    "id": 70231
+  },
+  {
+    "name": "CH Bucharest",
+    "id": 70291
+  },
+  {
+    "name": "Pizza Shop",
+    "id": 70407
+  },
+  {
+    "name": "Cofetaria Georgy's Mosilor",
+    "id": 70477
+  },
+  {
+    "name": "Primo Fast Food Romancierilor",
+    "id": 70695
+  },
+  {
+    "name": "Super Afumatura",
+    "id": 71433
+  },
+  {
+    "name": "Tobacco & Wine Shop",
+    "id": 71813
+  },
+  {
+    "name": "Story Pizza Giulesti",
+    "id": 73286
+  },
+  {
+    "name": "Casa Dragonului",
+    "id": 73313
+  },
+  {
+    "name": "FUIOR Restaurant",
+    "id": 74502
+  },
+  {
+    "name": "Jeonjuu Korean Restaurant",
+    "id": 74903
+  },
+  {
+    "name": "Grill 2 Go",
+    "id": 75275
+  },
+  {
+    "name": "Potcoava Regie",
+    "id": 75277
+  },
+  {
+    "name": "Korean Fried Chicken Magheru",
+    "id": 75379
+  },
+  {
+    "name": "Apollo Greek Restaurant",
+    "id": 75492
+  },
+  {
+    "name": "Puiu Mamii",
+    "id": 75818
+  },
+  {
+    "name": "Atelierul lui Radu Darie Ion Mihalache",
+    "id": 75832
+  },
+  {
+    "name": "Templul Soarelui Foisor",
+    "id": 76283
+  },
+  {
+    "name": "CHECK",
+    "id": 76515
+  },
+  {
+    "name": "Osteria Galletto",
+    "id": 76676
+  },
+  {
+    "name": "Restaurant NanJING",
+    "id": 76808
+  },
+  {
+    "name": "Autoservirea Oby",
+    "id": 76985
+  },
+  {
+    "name": "Bruncherry by Happy Eggs",
+    "id": 76989
+  },
+  {
+    "name": "Resturant Golden Blitz",
+    "id": 77105
+  },
+  {
+    "name": "Casa Vietnam",
+    "id": 77113
+  },
+  {
+    "name": "Mesogios Seafood Primaverii",
+    "id": 77190
+  },
+  {
+    "name": "Mathara Bath Kade",
+    "id": 77466
+  },
+  {
+    "name": "Oby Fast Food",
+    "id": 77709
+  },
+  {
+    "name": "Desh Kebab & Restaurant",
+    "id": 77710
+  },
+  {
+    "name": "Restaurant Mandaloun",
+    "id": 77718
+  },
+  {
+    "name": "Pasteis de Nata by Vanilla",
+    "id": 77721
+  },
+  {
+    "name": "Papa Gyros Traian",
+    "id": 77821
+  },
+  {
+    "name": "El Torito",
+    "id": 78104
+  },
+  {
+    "name": "Domino's Pizza Budisteanu",
+    "id": 78181
+  },
+  {
+    "name": "Nussdorf Restaurant",
+    "id": 78243
+  },
+  {
+    "name": "Shura Bistro",
+    "id": 78349
+  },
+  {
+    "name": "Hakuna Matata Garden",
+    "id": 78355
+  },
+  {
+    "name": "Mesopotamia Mall Vitan",
+    "id": 78377
+  },
+  {
+    "name": "Zaitoone",
+    "id": 78439
+  },
+  {
+    "name": "Casa Angus Beef Bar",
+    "id": 78483
+  },
+  {
+    "name": "Royal Bubble Tea - The King of Boba",
+    "id": 78487
+  },
+  {
+    "name": "King Doner",
+    "id": 78775
+  },
+  {
+    "name": "Pizzeria lui Andrei",
+    "id": 78924
+  },
+  {
+    "name": "OBA Burgers & Ribs",
+    "id": 79030
+  },
+  {
+    "name": "Ayas Lounge and Food",
+    "id": 79034
+  },
+  {
+    "name": "Choose Cheese",
+    "id": 79041
+  },
+  {
+    "name": "Long Fong Restaurant",
+    "id": 79044
+  },
+  {
+    "name": "Golden Woks Do It Yourself",
+    "id": 79227
+  },
+  {
+    "name": "MOISE - Israeli Kosher Restaurant",
+    "id": 79429
+  },
+  {
+    "name": "Frescoloco Panini Bar Campineanu",
+    "id": 79433
+  },
+  {
+    "name": "La Coltea Kebab",
+    "id": 79443
+  },
+  {
+    "name": "Popesti Station Shaorma!",
+    "id": 79657
+  },
+  {
+    "name": "Maya Fresh",
+    "id": 79824
+  },
+  {
+    "name": "Efendi Old Town",
+    "id": 79940
+  },
+  {
+    "name": "Zoomserie Unirii",
+    "id": 79944
+  },
+  {
+    "name": "La Dolce Milano",
+    "id": 80133
+  },
+  {
+    "name": "Zest Pasta Coltea",
+    "id": 80644
+  },
+  {
+    "name": "Cofetaria Savoarea Dulcelui",
+    "id": 80797
+  },
+  {
+    "name": "Gorilla's Crazy Burgers Berceni",
+    "id": 81061
+  },
+  {
+    "name": "Sibelle",
+    "id": 81115
+  },
+  {
+    "name": "Calif Iancului",
+    "id": 81257
+  },
+  {
+    "name": "Nuba Cafe Universitate",
+    "id": 81638
+  },
+  {
+    "name": "Pizzeria Locale",
+    "id": 81858
+  },
+  {
+    "name": "Gambino's Pizza",
+    "id": 81956
+  },
+  {
+    "name": "La Mici Pache",
+    "id": 82215
+  },
+  {
+    "name": "Mr. Crispy Decebal",
+    "id": 82335
+  },
+  {
+    "name": "Pain Plaisir Enescu",
+    "id": 82480
+  },
+  {
+    "name": "Fadel",
+    "id": 82878
+  },
+  {
+    "name": "Bigoli Pasta Fresca",
+    "id": 83232
+  },
+  {
+    "name": "Grădina Olari",
+    "id": 83992
+  },
+  {
+    "name": "Boutique sweet",
+    "id": 84105
+  },
+  {
+    "name": "Taverna Racilor by Pescobar - Herastrau",
+    "id": 84637
+  },
+  {
+    "name": "Dristor Grill Steakhouse Apaca",
+    "id": 84638
+  },
+  {
+    "name": "Fler Lebanese Cuisine",
+    "id": 84641
+  },
+  {
+    "name": "Caju by Joseph Hadad",
+    "id": 84773
+  },
+  {
+    "name": "Mace by Joseph Hadad",
+    "id": 84775
+  },
+  {
+    "name": "Cantina Dima's",
+    "id": 84776
+  },
+  {
+    "name": "Kostas Mansion",
+    "id": 85287
+  },
+  {
+    "name": "Sciccheria Rosetti",
+    "id": 86548
+  },
+  {
+    "name": "Pizza Hut Dorobanti",
+    "id": 86605
+  },
+  {
+    "name": "Restaurant autoservire",
+    "id": 86710
+  },
+  {
+    "name": "La Mama Universitate",
+    "id": 86839
+  },
+  {
+    "name": "Grabit Burger Bar",
+    "id": 87577
+  },
+  {
+    "name": "Negroni Aperitivo Bar",
+    "id": 88695
+  },
+  {
+    "name": "Urban Bistro",
+    "id": 88698
+  },
+  {
+    "name": "Restaurant Carol’s",
+    "id": 88912
+  },
+  {
+    "name": "Rainbowls Unirii",
+    "id": 89136
+  },
+  {
+    "name": "Hanu' Berarilor Uranus",
+    "id": 89291
+  },
+  {
+    "name": "Panzanella",
+    "id": 89418
+  },
+  {
+    "name": "Liwan",
+    "id": 89674
+  },
+  {
+    "name": "Starbucks® Universitate Bucuresti",
+    "id": 89776
+  },
+  {
+    "name": "Restaurant Boem - Gust de povestit",
+    "id": 90545
+  },
+  {
+    "name": "Asian Lab",
+    "id": 90779
+  },
+  {
+    "name": "Di'Vino doner kebab",
+    "id": 91204
+  },
+  {
+    "name": "Dulciurile Matusii",
+    "id": 91295
+  },
+  {
+    "name": "Burgers by Ferma Baciu",
+    "id": 91534
+  },
+  {
+    "name": "French Revolution Rosetti",
+    "id": 91681
+  },
+  {
+    "name": "Ristorante Cipollini",
+    "id": 92109
+  },
+  {
+    "name": "Trattoria di David",
+    "id": 92389
+  },
+  {
+    "name": "M1 Kebap",
+    "id": 93261
+  },
+  {
+    "name": "KFC Mihai Bravu Drive-Thru",
+    "id": 93416
+  },
+  {
+    "name": "Paul Universitate",
+    "id": 93552
+  },
+  {
+    "name": "Noodle Pack Unirii",
+    "id": 93860
+  },
+  {
+    "name": "Pepsi store",
+    "id": 93923
+  },
+  {
+    "name": "A37 Snitelarie",
+    "id": 94852
+  },
+  {
+    "name": "Imbiss by Edy",
+    "id": 94853
+  },
+  {
+    "name": "Infinity Lounge Eminescu",
+    "id": 95750
+  },
+  {
+    "name": "McDonald's Unirea",
+    "id": 97112
+  },
+  {
+    "name": "BOMBER Sub",
+    "id": 97634
+  },
+  {
+    "name": "Cream Dream",
+    "id": 97953
+  },
+  {
+    "name": "Kunnai",
+    "id": 98413
+  },
+  {
+    "name": "Manufaktura Promenada",
+    "id": 98430
+  },
+  {
+    "name": "Ana Pan Coposu",
+    "id": 98716
+  },
+  {
+    "name": "Apio",
+    "id": 99515
+  },
+  {
+    "name": "First Coffee",
+    "id": 99820
+  },
+  {
+    "name": "Crispy Factory",
+    "id": 100410
+  },
+  {
+    "name": "Mare E Monti",
+    "id": 100411
+  },
+  {
+    "name": "Traditia Gustului",
+    "id": 100514
+  },
+  {
+    "name": "Magazin de vinuri - Moșia Panciu",
+    "id": 100880
+  },
+  {
+    "name": "Mogul Kebab",
+    "id": 100933
+  },
+  {
+    "name": "Burgero Pizza",
+    "id": 101325
+  },
+  {
+    "name": "To Kapilio",
+    "id": 101382
+  },
+  {
+    "name": "Crumb Bakery",
+    "id": 101441
+  },
+  {
+    "name": "BEP VIET Restaurant",
+    "id": 101767
+  },
+  {
+    "name": "3F Mega Mall",
+    "id": 102021
+  },
+  {
+    "name": "FRENCHIES BURGERS DACIA",
+    "id": 102349
+  },
+  {
+    "name": "Cofetăria zaha",
+    "id": 103885
+  },
+  {
+    "name": "Eden to go",
+    "id": 104177
+  },
+  {
+    "name": "Auchan Vitan",
+    "id": 104330
+  },
+  {
+    "name": "Parfum de Grătar",
+    "id": 104465
+  },
+  {
+    "name": "Sorridi Pizza",
+    "id": 104698
+  },
+  {
+    "name": "Le Coq Frit",
+    "id": 104712
+  },
+  {
+    "name": "EAT CLEAN",
+    "id": 104744
+  },
+  {
+    "name": "La Burgeria",
+    "id": 104873
+  },
+  {
+    "name": "Mexikanos",
+    "id": 105340
+  },
+  {
+    "name": "Budapesta",
+    "id": 105378
+  },
+  {
+    "name": "Velocita Rosetti",
+    "id": 105854
+  },
+  {
+    "name": "Savage Garden",
+    "id": 107062
+  },
+  {
+    "name": "Ruby Coffee Nuts Chocolate",
+    "id": 107529
+  },
+  {
+    "name": "Desh Express",
+    "id": 107929
+  },
+  {
+    "name": "LITTLE NEW YORK",
+    "id": 108357
+  },
+  {
+    "name": "Restaurant Dami",
+    "id": 108455
+  },
+  {
+    "name": "Little Hanoi Bucuresti",
+    "id": 108693
+  },
+  {
+    "name": "CAPPUCCINO",
+    "id": 108699
+  },
+  {
+    "name": "Vin Magazin",
+    "id": 109354
+  },
+  {
+    "name": "`Gnocch Gnocch",
+    "id": 109681
+  },
+  {
+    "name": "PORCII COMOZI",
+    "id": 110857
+  },
+  {
+    "name": "The S’aint",
+    "id": 111430
+  },
+  {
+    "name": "Burgers & Lobsters",
+    "id": 111575
+  },
+  {
+    "name": "Sagakura Calea Victoriei",
+    "id": 111663
+  },
+  {
+    "name": "Shaormitza Uverturii",
+    "id": 111715
+  },
+  {
+    "name": "Gluten Glory Bakery & Canteen",
+    "id": 112252
+  },
+  {
+    "name": "CINNART Cinnamon Rolls Cafe",
+    "id": 113052
+  },
+  {
+    "name": "Piccolo Mondo",
+    "id": 113053
+  },
+  {
+    "name": "Frog",
+    "id": 113178
+  },
+  {
+    "name": "Star Cohn Coffee",
+    "id": 113676
+  },
+  {
+    "name": "Cofetaria Elizabeth",
+    "id": 113800
+  },
+  {
+    "name": "Tudi’s - Tudor Arghezi",
+    "id": 113959
+  },
+  {
+    "name": "Pizza Napoletinii Vasile Lascăr",
+    "id": 114742
+  },
+  {
+    "name": "Take A Bite",
+    "id": 114810
+  },
+  {
+    "name": "KFC Iancului Drive-Thru",
+    "id": 115093
+  },
+  {
+    "name": "Maia Pizza Oltenitei",
+    "id": 115567
+  },
+  {
+    "name": "Nikos Greek Taverna Oltenitei",
+    "id": 115704
+  },
+  {
+    "name": "Restaurant Balkani",
+    "id": 116444
+  },
+  {
+    "name": "Patiseria LUCA - Batistei",
+    "id": 116465
+  },
+  {
+    "name": "Saporia Pizza Bar",
+    "id": 116529
+  },
+  {
+    "name": "Fabrica de Ciorbe Batistei",
+    "id": 116731
+  },
+  {
+    "name": "Sambal Shack",
+    "id": 116894
+  },
+  {
+    "name": "Daphne",
+    "id": 117047
+  },
+  {
+    "name": "Oggi",
+    "id": 117141
+  },
+  {
+    "name": "Yamnami Cofetarie Artizanala",
+    "id": 118047
+  },
+  {
+    "name": "Fior di Napoli Victoriei",
+    "id": 118932
+  },
+  {
+    "name": "Edo Sushi",
+    "id": 119631
+  },
+  {
+    "name": "CUPPINO",
+    "id": 119714
+  },
+  {
+    "name": "Gregorys Romana",
+    "id": 120389
+  },
+  {
+    "name": "The Alien",
+    "id": 120647
+  },
+  {
+    "name": "Dulcinella",
+    "id": 120842
+  },
+  {
+    "name": "HighWay Burger",
+    "id": 120865
+  },
+  {
+    "name": "Ala Micu' Decebal",
+    "id": 121137
+  },
+  {
+    "name": "Happy",
+    "id": 121802
+  },
+  {
+    "name": "Mosilor Brooklyn Drinks Market",
+    "id": 122346
+  },
+  {
+    "name": "Trattoria Monza Baba Novac",
+    "id": 122513
+  },
+  {
+    "name": "Epic kebab",
+    "id": 122565
+  },
+  {
+    "name": "Gorilla's Crazy Burgers Pipera",
+    "id": 122872
+  },
+  {
+    "name": "House of Cravings",
+    "id": 122904
+  },
+  {
+    "name": "Zema Food Carol I",
+    "id": 122943
+  },
+  {
+    "name": "Ginoteca",
+    "id": 123823
+  },
+  {
+    "name": "Matinee Floreasca",
+    "id": 124205
+  },
+  {
+    "name": "PIZZA VOLLA",
+    "id": 124269
+  },
+  {
+    "name": "MARIOS PIZZA GRIVITEI",
+    "id": 124423
+  },
+  {
+    "name": "A La Buffet",
+    "id": 124700
+  },
+  {
+    "name": "Bastoni | Sapori Toscani",
+    "id": 124714
+  },
+  {
+    "name": "Ala Micu' Crangasi",
+    "id": 124752
+  },
+  {
+    "name": "Knafeiada",
+    "id": 125070
+  },
+  {
+    "name": "Isan Thai Kitchen Central",
+    "id": 125155
+  },
+  {
+    "name": "Cab'n Go Coffee",
+    "id": 125384
+  },
+  {
+    "name": "Restaurant Capitale",
+    "id": 125404
+  },
+  {
+    "name": "Zadok Kosher Restaurant",
+    "id": 125409
+  },
+  {
+    "name": "Liquid Spirits",
+    "id": 126569
+  },
+  {
+    "name": "Taverna Georgia",
+    "id": 126667
+  },
+  {
+    "name": "Tamashi Sushi & More",
+    "id": 126858
+  },
+  {
+    "name": "K Chicken Korean",
+    "id": 127874
+  },
+  {
+    "name": "Floraria Figaro",
+    "id": 128271
+  },
+  {
+    "name": "Caramelle",
+    "id": 128323
+  },
+  {
+    "name": "Sip Coffee and Wine",
+    "id": 128658
+  },
+  {
+    "name": "Restaurant Thalia",
+    "id": 128695
+  },
+  {
+    "name": "Eggspress",
+    "id": 128948
+  },
+  {
+    "name": "Tapastick",
+    "id": 129351
+  },
+  {
+    "name": "Philipo Pizza & Schiatta",
+    "id": 129395
+  },
+  {
+    "name": "Healthy Don Buritto Bucuresti",
+    "id": 129700
+  },
+  {
+    "name": "Pasta bella",
+    "id": 130210
+  },
+  {
+    "name": "Ciorbarie Rosetti",
+    "id": 130575
+  },
+  {
+    "name": "Gorilla's Crazy Tacos Berceni",
+    "id": 130672
+  },
+  {
+    "name": "Happy Food",
+    "id": 131199
+  },
+  {
+    "name": "La Cocoșatu",
+    "id": 131227
+  },
+  {
+    "name": "Coco Jardin",
+    "id": 131878
+  },
+  {
+    "name": "EXPRESS Food & Drink",
+    "id": 132720
+  },
+  {
+    "name": "Snitel Haus Titan",
+    "id": 133305
+  },
+  {
+    "name": "Dinstinct Flowers",
+    "id": 133318
+  },
+  {
+    "name": "Flauar",
+    "id": 133326
+  },
+  {
+    "name": "Floraria Petruta",
+    "id": 133374
+  },
+  {
+    "name": "Floraria Amazon",
+    "id": 133387
+  },
+  {
+    "name": "Bloomeria",
+    "id": 133767
+  },
+  {
+    "name": "Cloud98 Coffee",
+    "id": 133778
+  },
+  {
+    "name": "City Flowers Centrul Vechi",
+    "id": 133856
+  },
+  {
+    "name": "Deja Brew Caffe & Food",
+    "id": 135130
+  },
+  {
+    "name": "Kyo Sushi Bar",
+    "id": 135192
+  },
+  {
+    "name": "EL MAGUEY-Tacos & Burritos Mexicanos Bucuresti",
+    "id": 135435
+  },
+  {
+    "name": "Hesburger Mega Mall",
+    "id": 135579
+  },
+  {
+    "name": "Atelierul de Ciorbe Crangasi",
+    "id": 135628
+  },
+  {
+    "name": "Sex Shop 4Love Bucuresti 1",
+    "id": 135668
+  },
+  {
+    "name": "Thai Thai",
+    "id": 136237
+  },
+  {
+    "name": "Eat.repeat",
+    "id": 136392
+  },
+  {
+    "name": "Focacceria Dal Parmigiano",
+    "id": 136582
+  },
+  {
+    "name": "Roses & More",
+    "id": 137464
+  },
+  {
+    "name": "Zao Colentina",
+    "id": 137550
+  },
+  {
+    "name": "Haveli",
+    "id": 137720
+  },
+  {
+    "name": "Smokemania",
+    "id": 137774
+  },
+  {
+    "name": "Carrefour Unirii (9166)",
+    "id": 137802
+  },
+  {
+    "name": "The Burgers by Paul Vrabie (11 iunie)",
+    "id": 138242
+  },
+  {
+    "name": "Da Burger",
+    "id": 138243
+  },
+  {
+    "name": "PENNY COLENTINA (4541)",
+    "id": 138496
+  },
+  {
+    "name": "arzu",
+    "id": 138975
+  },
+  {
+    "name": "Mofturi Dulci",
+    "id": 139133
+  },
+  {
+    "name": "Turkish Doner Grill Bucuresti",
+    "id": 139307
+  },
+  {
+    "name": "Cuptorul Urban",
+    "id": 139341
+  },
+  {
+    "name": "LBFC (Le Bab Fried Chicken) - Militari",
+    "id": 139462
+  },
+  {
+    "name": "Smashed Amzei",
+    "id": 139518
+  },
+  {
+    "name": "Vitium",
+    "id": 140175
+  },
+  {
+    "name": "Cofetaria Scala Evolution",
+    "id": 140327
+  },
+  {
+    "name": "Chocoloco Victoriei",
+    "id": 140445
+  },
+  {
+    "name": "Panini Nur Luicaa",
+    "id": 140723
+  },
+  {
+    "name": "Fauna Coffee Shop",
+    "id": 141300
+  },
+  {
+    "name": "ZenLife",
+    "id": 141356
+  },
+  {
+    "name": "Tohani Wine Shop",
+    "id": 141860
+  },
+  {
+    "name": "Restaurant La Copac",
+    "id": 142026
+  },
+  {
+    "name": "SMASHY",
+    "id": 142407
+  },
+  {
+    "name": "Poem Chocolat",
+    "id": 142522
+  },
+  {
+    "name": "Franklin Nashville Style Fried Chicken",
+    "id": 143092
+  },
+  {
+    "name": "Ruah Specialty Coffee",
+    "id": 143249
+  },
+  {
+    "name": "Teglia Pizza Pasta Panini",
+    "id": 144426
+  },
+  {
+    "name": "iMZA Fine Cuisine",
+    "id": 144433
+  },
+  {
+    "name": "One Puff",
+    "id": 144612
+  },
+  {
+    "name": "Lets Yoop",
+    "id": 144630
+  },
+  {
+    "name": "Chanh Restaurant Vietnamez Bucuresti",
+    "id": 145577
+  },
+  {
+    "name": "Chic Hub Cafe",
+    "id": 145579
+  },
+  {
+    "name": "AMID Kebap Brancoveanu",
+    "id": 145747
+  },
+  {
+    "name": "Sharo Kebab",
+    "id": 145859
+  },
+  {
+    "name": "Bryo Appetite",
+    "id": 146747
+  },
+  {
+    "name": "Los Amantes",
+    "id": 146986
+  },
+  {
+    "name": "Happy PetShop&Spa",
+    "id": 147136
+  },
+  {
+    "name": "Floraria Elisa",
+    "id": 147467
+  },
+  {
+    "name": "Tradiții Urbane",
+    "id": 148018
+  },
+  {
+    "name": "Restaurant Beirut",
+    "id": 148057
+  },
+  {
+    "name": "Seoul Restaurant Korean",
+    "id": 148253
+  },
+  {
+    "name": "Bartini X Le Bab",
+    "id": 148750
+  },
+  {
+    "name": "XP Flowers",
+    "id": 149011
+  },
+  {
+    "name": "Banjo Smash Burger",
+    "id": 149189
+  },
+  {
+    "name": "cerc.",
+    "id": 149465
+  },
+  {
+    "name": "ROYAL SUSHI HOUSE",
+    "id": 149547
+  },
+  {
+    "name": "Fatafit Lebanese snack&grill",
+    "id": 150147
+  },
+  {
+    "name": "IL CALCIO BY MR VAL ATHENEU",
+    "id": 150172
+  },
+  {
+    "name": "Boom Burger Unirii",
+    "id": 150253
+  },
+  {
+    "name": "Boom Burger Colentina",
+    "id": 150301
+  },
+  {
+    "name": "Cafeneaua Natiei Bucuresti",
+    "id": 150307
+  },
+  {
+    "name": "Noodlz Unirii",
+    "id": 150609
+  },
+  {
+    "name": "Mister Kebab",
+    "id": 151890
+  },
+  {
+    "name": "Lanka 2 go",
+    "id": 151978
+  },
+  {
+    "name": "Gigi Burger",
+    "id": 152168
+  },
+  {
+    "name": "Mancare cu Poveste",
+    "id": 152646
+  },
+  {
+    "name": "Antico Panino",
+    "id": 153380
+  },
+  {
+    "name": "Tart Sweet Gallery",
+    "id": 153395
+  },
+  {
+    "name": "B3ton Restobar Dacia",
+    "id": 153886
+  },
+  {
+    "name": "Focaccino",
+    "id": 153961
+  },
+  {
+    "name": "Ioachim Pizza",
+    "id": 155121
+  },
+  {
+    "name": "Tomis Clatite",
+    "id": 155173
+  },
+  {
+    "name": "Gyrosseria",
+    "id": 155768
+  },
+  {
+    "name": "Shaormeria Happy Food",
+    "id": 155986
+  },
+  {
+    "name": "Camera Lucida Lab",
+    "id": 156034
+  },
+  {
+    "name": "Smash Gorilla Berceni",
+    "id": 156512
+  },
+  {
+    "name": "Smash Gorilla Pipera",
+    "id": 157013
+  },
+  {
+    "name": "Smash Gorilla Militari",
+    "id": 157022
+  },
+  {
+    "name": "The Food House",
+    "id": 157270
+  },
+  {
+    "name": "Mirador Rooftop",
+    "id": 157794
+  },
+  {
+    "name": "shandrama Batistei",
+    "id": 158331
+  },
+  {
+    "name": "CENTRALE PIZZA",
+    "id": 158381
+  },
+  {
+    "name": "Gyrosseria AFI",
+    "id": 158503
+  },
+  {
+    "name": "Michael's Bagel",
+    "id": 158790
+  },
+  {
+    "name": "Dorobanți Doner",
+    "id": 159564
+  },
+  {
+    "name": "Grain Trip",
+    "id": 159742
+  },
+  {
+    "name": "Shopitaly",
+    "id": 159743
+  },
+  {
+    "name": "SANKI RAMENBAR",
+    "id": 159769
+  },
+  {
+    "name": "Ciorbarium",
+    "id": 160285
+  },
+  {
+    "name": "Tastyland",
+    "id": 160876
+  },
+  {
+    "name": "Atelier Rebul",
+    "id": 162183
+  },
+  {
+    "name": "Sandwich La Juma de Kil",
+    "id": 162951
+  },
+  {
+    "name": "Night Emotion Sex Shop",
+    "id": 163047
+  },
+  {
+    "name": "Burger Boyz",
+    "id": 163219
+  },
+  {
+    "name": "Molf",
+    "id": 163879
+  },
+  {
+    "name": "Patiseria LUCA - 1 Decembrie",
+    "id": 164019
+  },
+  {
+    "name": "HABIBI by Ahmad",
+    "id": 164332
+  },
+  {
+    "name": "Tucano Coffee Universitate",
+    "id": 164595
+  },
+  {
+    "name": "Sushi Gallery Pipera",
+    "id": 165156
+  },
+  {
+    "name": "Bulgust",
+    "id": 167542
+  },
+  {
+    "name": "Beijing Garden",
+    "id": 167776
+  },
+  {
+    "name": "Ciorbe pe Dorobanti",
+    "id": 169085
+  },
+  {
+    "name": "Circus Burgers",
+    "id": 169261
+  },
+  {
+    "name": "Masa Bistro",
+    "id": 169458
+  },
+  {
+    "name": "FUGO - Romanian Smashed",
+    "id": 169598
+  },
+  {
+    "name": "Animaletto Pizza",
+    "id": 169611
+  },
+  {
+    "name": "Smols Parklake",
+    "id": 169964
+  },
+  {
+    "name": "L'incontro",
+    "id": 170168
+  },
+  {
+    "name": "Batroun lebanese cuisine -Mega Mall",
+    "id": 170234
+  },
+  {
+    "name": "Micoteca",
+    "id": 170733
+  },
+  {
+    "name": "Kaufland  Popa Nan (6810)",
+    "id": 170899
+  },
+  {
+    "name": "Corso Brasserie",
+    "id": 171773
+  },
+  {
+    "name": "5 Bites",
+    "id": 171834
+  },
+  {
+    "name": "Massari Pizza Napoletana",
+    "id": 171839
+  },
+  {
+    "name": "Shaormeria Vitan",
+    "id": 172423
+  },
+  {
+    "name": "HAI HUI PE FERDINAND",
+    "id": 172905
+  },
+  {
+    "name": "BANEASA GRILL",
+    "id": 172979
+  },
+  {
+    "name": "Cofetaria Sweven",
+    "id": 173065
+  },
+  {
+    "name": "Crust Pizza",
+    "id": 174475
+  },
+  {
+    "name": "Carne",
+    "id": 174852
+  },
+  {
+    "name": "Tbiliso(Georgian cuisine)",
+    "id": 175140
+  },
+  {
+    "name": "Esushi Veranda Mall",
+    "id": 175532
+  },
+  {
+    "name": "Stadio Atrium",
+    "id": 175697
+  },
+  {
+    "name": "STRAWBLING",
+    "id": 176039
+  },
+  {
+    "name": "Babamia",
+    "id": 176313
+  },
+  {
+    "name": "COCA",
+    "id": 177802
+  },
+  {
+    "name": "Aniela Flowers",
+    "id": 177935
+  },
+  {
+    "name": "BAB’S ROTISSERIE | OBOR",
+    "id": 178032
+  },
+  {
+    "name": "La Istanbul Kebap",
+    "id": 178927
+  },
+  {
+    "name": "Poke Balls",
+    "id": 179120
+  },
+  {
+    "name": "Creperia",
+    "id": 179371
+  },
+  {
+    "name": "Shaormitza Foisorului",
+    "id": 180249
+  },
+  {
+    "name": "Antiochia Kebap",
+    "id": 180275
+  },
+  {
+    "name": "Phone Pizza",
+    "id": 180331
+  },
+  {
+    "name": "Cartuf Romana",
+    "id": 180404
+  },
+  {
+    "name": "Tasty Box Vitan",
+    "id": 180481
+  },
+  {
+    "name": "PICNIC Sandwich Atelier",
+    "id": 180521
+  },
+  {
+    "name": "PizzaMania Al Taglio",
+    "id": 182536
+  },
+  {
+    "name": "PANE",
+    "id": 182623
+  },
+  {
+    "name": "PHATTY",
+    "id": 182667
+  },
+  {
+    "name": "Confiture Café Unirii",
+    "id": 182696
+  },
+  {
+    "name": "Simigeria Matei Piața Romană",
+    "id": 182983
+  },
+  {
+    "name": "Margherita panini & pizza bar",
+    "id": 183032
+  },
+  {
+    "name": "Liege Brasserie",
+    "id": 183107
+  },
+  {
+    "name": "Route 31 Diner",
+    "id": 183185
+  },
+  {
+    "name": "Slider Victoriei by Bossman’s Burgr Factory",
+    "id": 183249
+  },
+  {
+    "name": "Burger Vibes",
+    "id": 183408
+  },
+  {
+    "name": "Waterloo Taverne Traian",
+    "id": 183428
+  },
+  {
+    "name": "Dodo Pizza Regina Elisabeta",
+    "id": 183898
+  },
+  {
+    "name": "La TINE - Taste is not enough",
+    "id": 184194
+  },
+  {
+    "name": "Big Smash",
+    "id": 184695
+  },
+  {
+    "name": "Crazy Crispy Victoriei",
+    "id": 185138
+  },
+  {
+    "name": "Burgerati Victoriei",
+    "id": 185145
+  },
+  {
+    "name": "Butter",
+    "id": 185667
+  },
+  {
+    "name": "Emar Shaorma",
+    "id": 186876
+  },
+  {
+    "name": "Shaormeria C&A Crangasi",
+    "id": 187272
+  },
+  {
+    "name": "La limita",
+    "id": 187350
+  },
+  {
+    "name": "LUGO RESTAURANT & LOUNGE SRL",
+    "id": 188013
+  },
+  {
+    "name": "Fabrica de Tocanite Romana",
+    "id": 188040
+  },
+  {
+    "name": "Atelierul De Pranz",
+    "id": 188156
+  },
+  {
+    "name": "Daily Crave",
+    "id": 188751
+  },
+  {
+    "name": "Trafika",
+    "id": 188961
+  },
+  {
+    "name": "Room Service",
+    "id": 188963
+  },
+  {
+    "name": "La Nenea Iancu",
+    "id": 189013
+  },
+  {
+    "name": "Taverna Racilor by Pescobar - Drumul Taberei",
+    "id": 189431
+  },
+  {
+    "name": "Gourmet Street Food By Chef Munti Mosilor",
+    "id": 189990
+  },
+  {
+    "name": "KINGS HOUSE RESTURANT & CLUB",
+    "id": 190317
+  },
+  {
+    "name": "IL TAGLIERE",
+    "id": 190407
+  },
+  {
+    "name": "Floraria CreatorulDeVise",
+    "id": 190932
+  },
+  {
+    "name": "KATSU RAMEN DELIVERY",
+    "id": 191392
+  },
+  {
+    "name": "CAPRESE",
+    "id": 191422
+  },
+  {
+    "name": "Flori Deosebite",
+    "id": 191597
+  },
+  {
+    "name": "Pofta Inimii",
+    "id": 191930
+  },
+  {
+    "name": "Yo Pizza",
+    "id": 192144
+  },
+  {
+    "name": "DA Pizza",
+    "id": 192145
+  },
+  {
+    "name": "Burger Island",
+    "id": 192345
+  },
+  {
+    "name": "BERCENI 53",
+    "id": 192397
+  },
+  {
+    "name": "Tantuni House",
+    "id": 193074
+  },
+  {
+    "name": "Smash King",
+    "id": 193197
+  },
+  {
+    "name": "Ghost Pizza",
+    "id": 193203
+  },
+  {
+    "name": "Bibo Burgers Cotroceni",
+    "id": 193427
+  },
+  {
+    "name": "Mara Mura Ateneu",
+    "id": 194363
+  },
+  {
+    "name": "Toka",
+    "id": 194371
+  },
+  {
+    "name": "Ubud Spa",
+    "id": 194733
+  },
+  {
+    "name": "La Cocosatu Foisor",
+    "id": 195320
+  },
+  {
+    "name": "Springtime Cooked Food Academiei",
+    "id": 195325
+  },
+  {
+    "name": "Springtime Academiei",
+    "id": 195329
+  },
+  {
+    "name": "Toate Bune Shaorma",
+    "id": 195591
+  },
+  {
+    "name": "Laffé by Mezeya",
+    "id": 195635
+  },
+  {
+    "name": "Honest Meals",
+    "id": 195656
+  },
+  {
+    "name": "Gelateria la Giuggiola",
+    "id": 195781
+  },
+  {
+    "name": "COPT Universitate",
+    "id": 195788
+  },
+  {
+    "name": "Gelateria la Giuggiola",
+    "id": 195792
+  },
+  {
+    "name": "COPT Unirii",
+    "id": 195834
+  },
+  {
+    "name": "BestFood - Uverturii",
+    "id": 195881
+  },
+  {
+    "name": "Burger Buzz Central",
+    "id": 195985
+  },
+  {
+    "name": "Smes Bro Central",
+    "id": 195988
+  },
+  {
+    "name": "Floraria Fiore Rosetti",
+    "id": 196599
+  },
+  {
+    "name": "Ghost Burgers",
+    "id": 196963
+  },
+  {
+    "name": "Fomizza - Mihalache",
+    "id": 197619
+  },
+  {
+    "name": "Amir Kebab",
+    "id": 198380
+  },
+  {
+    "name": "Zaffron",
+    "id": 198598
+  },
+  {
+    "name": "CROCANTE",
+    "id": 198986
+  },
+  {
+    "name": "Cuptorul cu lemne",
+    "id": 199509
+  },
+  {
+    "name": "Nomo Delivery - Mosilor",
+    "id": 199562
+  },
+  {
+    "name": "Zexe Blanc",
+    "id": 199736
+  },
+  {
+    "name": "Crispy Brothers",
+    "id": 199832
+  },
+  {
+    "name": "La Ciorbarul Iscusit",
+    "id": 200123
+  },
+  {
+    "name": "Dabo Doner Unirii",
+    "id": 200328
+  },
+  {
+    "name": "Mei Wei",
+    "id": 200330
+  },
+  {
+    "name": "Anelyse Gelato Artigianale",
+    "id": 200698
+  },
+  {
+    "name": "Focado Orhideea",
+    "id": 200700
+  },
+  {
+    "name": "Jack's Pub",
+    "id": 200713
+  },
+  {
+    "name": "La lipie&felie",
+    "id": 200808
+  },
+  {
+    "name": "ROST COFFEE",
+    "id": 200839
+  },
+  {
+    "name": "Eleven Restaurant",
+    "id": 200884
+  },
+  {
+    "name": "Borsul din Bordei",
+    "id": 200948
+  },
+  {
+    "name": "UVA Wine Shop & Bar",
+    "id": 200959
+  },
+  {
+    "name": "Floraly",
+    "id": 201193
+  },
+  {
+    "name": "Nord Treasure Sun Plaza",
+    "id": 201310
+  },
+  {
+    "name": "Bellgo Burger",
+    "id": 202401
+  },
+  {
+    "name": "Liberty Smash Carol",
+    "id": 202747
+  },
+  {
+    "name": "Shaormeria Cotroceni",
+    "id": 202757
+  },
+  {
+    "name": "PIZZA LEGGERA",
+    "id": 202888
+  },
+  {
+    "name": "K SOHO",
+    "id": 203026
+  },
+  {
+    "name": "Chili's Baneasa",
+    "id": 203033
+  },
+  {
+    "name": "Las Clatite",
+    "id": 203136
+  },
+  {
+    "name": "Juuun Street Food",
+    "id": 203264
+  },
+  {
+    "name": "SEYO TIRAMISU & COFFEE",
+    "id": 412497
+  },
+  {
+    "name": "Uzina de Mancare",
+    "id": 682500
+  },
+  {
+    "name": "Saj Bros",
+    "id": 712561
+  },
+  {
+    "name": "AYT Steak House Drumul Taberei",
+    "id": 772522
+  },
+  {
+    "name": "Burgeri & Clatite",
+    "id": 922501
+  },
+  {
+    "name": "Cremma Specialty Cafe",
+    "id": 952528
+  },
+  {
+    "name": "RYU Sando Bar",
+    "id": 982534
+  },
+  {
+    "name": "Probably the Best Matcha by BULLSEYE",
+    "id": 982548
+  }
+]

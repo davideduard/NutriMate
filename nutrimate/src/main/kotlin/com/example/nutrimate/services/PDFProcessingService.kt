@@ -2,6 +2,7 @@ package com.example.nutrimate.services
 
 import com.example.nutrimate.SystemPromptsConstants
 import com.example.nutrimate.dtos.MenuExtractionDTO
+import com.example.nutrimate.exception.Errors
 import com.example.nutrimate.model.LLMMenuItem
 import com.example.nutrimate.model.MenuItem
 import com.example.nutrimate.model.Restaurant
@@ -26,26 +27,33 @@ class PDFProcessingService(
     }
 
     override fun process(files: List<MultipartFile>, restaurantName: String): MenuExtractionDTO {
-        // The vision model reads each attachment in one call (e.g. several photos of one menu).
-        val attachments = files.map {
-            LLMService.FileAttachment(
-                it.bytes,
-                it.originalFilename ?: "menu",
-                it.contentType ?: "application/pdf"
-            )
+        logger.info("Starting menu extraction [restaurant=$restaurantName files=${files.size}]")
+        try {
+            // The vision model reads each attachment in one call (e.g. several photos of one menu).
+            val attachments = files.map {
+                LLMService.FileAttachment(
+                    it.bytes,
+                    it.originalFilename ?: "menu",
+                    it.contentType ?: "application/pdf"
+                )
+            }
+            val llmResponse = llmService.chatWithFiles(SystemPromptsConstants.EXTRACT_MENU, attachments)
+            logger.info("RAW LLM Response: $llmResponse")
+
+            val llmMenuItems: List<LLMMenuItem> = mapper.readValue(extractJsonArray(llmResponse))
+            val restaurant = restaurantRepository.findByName(restaurantName)
+                ?: restaurantRepository.save(Restaurant().apply { name = restaurantName })
+
+            val menuItems = llmMenuItems.map { it.toMenuItem(restaurant) }
+            logger.info("Extracted ${menuItems.size} menu items [restaurant=$restaurantName]")
+
+            menuItemsRepository.saveAll(menuItems)
+            logger.info("Menu extraction complete [restaurant=$restaurantName items=${menuItems.size}]")
+            return MenuExtractionDTO(menuItems, restaurant)
+        } catch (e: Exception) {
+            logger.error("Menu extraction failed [restaurant=$restaurantName]: ${e.message}", e)
+            throw Errors.MENU_EXTRACT_FAILED
         }
-        val llmResponse = llmService.chatWithFiles(SystemPromptsConstants.EXTRACT_MENU, attachments)
-        logger.info("RAW LLM Response: $llmResponse")
-
-        val llmMenuItems: List<LLMMenuItem> = mapper.readValue(extractJsonArray(llmResponse))
-        val restaurant = restaurantRepository.findByName(restaurantName)
-            ?: restaurantRepository.save(Restaurant().apply { name = restaurantName })
-
-        val menuItems = llmMenuItems.map { it.toMenuItem(restaurant) }
-        logger.info("Retrieved ${menuItems.size} menu items")
-
-        menuItemsRepository.saveAll(menuItems)
-        return MenuExtractionDTO(menuItems, restaurant)
     }
 
     /**

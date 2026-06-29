@@ -1,5 +1,7 @@
 package com.example.nutrimate.services
 
+import com.example.nutrimate.exception.Errors
+import org.slf4j.LoggerFactory
 import org.springframework.beans.factory.annotation.Value
 import org.springframework.http.client.SimpleClientHttpRequestFactory
 import org.springframework.stereotype.Service
@@ -18,6 +20,8 @@ class LLMService(
         setConnectTimeout(Duration.ofSeconds(15))
         setReadTimeout(Duration.ofMinutes(3))
     }
+
+    private val logger = LoggerFactory.getLogger(LLMService::class.java)
 
     private val client = RestClient.builder()
         .baseUrl(baseUrl)
@@ -72,17 +76,25 @@ class LLMService(
     }
 
     private fun send(request: Map<String, Any>): String {
-        val response = client.post()
-            .uri("/chat/completions")
-            .header("Content-Type", "application/json")
-            .apply { if (apiKey.isNotBlank()) header("Authorization", "Bearer $apiKey") }
-            .body(request)
-            .retrieve()
-            .body(Map::class.java)
+        logger.info("Sending LLM request [model=$model]")
+        try {
+            val response = client.post()
+                .uri("/chat/completions")
+                .header("Content-Type", "application/json")
+                .apply { if (apiKey.isNotBlank()) header("Authorization", "Bearer $apiKey") }
+                .body(request)
+                .retrieve()
+                .body(Map::class.java)
 
-        @Suppress("UNCHECKED_CAST")
-        val choices = response?.get("choices") as? List<Map<String, Any>>
-        val message = choices?.firstOrNull()?.get("message") as? Map<String, Any>
-        return message?.get("content") as? String ?: ""
+            @Suppress("UNCHECKED_CAST")
+            val choices = response?.get("choices") as? List<Map<String, Any>>
+            val message = choices?.firstOrNull()?.get("message") as? Map<String, Any>
+            val content = message?.get("content") as? String ?: ""
+            logger.info("LLM response received [${content.length} chars]")
+            return content
+        } catch (e: Exception) {
+            logger.error("LLM request failed [model=$model]: ${e.message}", e)
+            throw Errors.LLM_FAILED
+        }
     }
 }

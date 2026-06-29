@@ -2,6 +2,19 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Response Style
+
+Always start every response with the user's name: **Eduard**.
+
+## Error Handling Pattern
+
+All errors must flow through `AppException` → `GlobalExceptionHandler`. No other exception type should escape a controller or service.
+
+- Wrap any infrastructure call (`save`, external HTTP, etc.) in `try { ... } catch (e: Exception)` and rethrow as `AppException(HttpStatus.INTERNAL_SERVER_ERROR, "...")` — every infra failure is a 500, no need to rethrow `AppException` separately
+- Business-rule violations (e.g. duplicate email detected via a pre-check) throw `AppException` directly with the appropriate status
+- Controllers and services never leak Spring/JPA/IO exceptions to the caller — the client only ever sees `AppException` responses
+- `GlobalExceptionHandler` handles `AppException` by status; `handleGeneric` is the last-resort fallback for anything unexpected
+
 ## Commands
 
 ```bash
